@@ -1,79 +1,51 @@
-# cybersecurity-journey
-Documenting my journey from cybersecurity fundamentals to SOC Analyst.
-# 🔵 Hi, I'm [Gopichand]
 
-### Aspiring Blue Team Security Professional | SOC Analyst | Cybersecurity
+**cybersecurity-journey**
 
-I'm a B.Tech student building practical cybersecurity skills with a strong focus on **Blue Team operations, Security Operations Center (SOC), threat detection, incident response, digital forensics, and threat hunting**.
+Documenting my journey from cybersecurity fundamentals to Red Teaming, Web Application Security, and Bug Bounty Hunting.
 
+🔴 **Hi, I'm [Gopichand]**
+
+
+Aspiring Red Teamer | Web Application Security Researcher | Bug Bounty Hunter
+
+I'm a B.Tech student building practical offensive security skills with a strong focus on Red Team operations, adversary simulation, web application security, vulnerability research, exploitation, and bug bounty hunting.
 My approach is simple:
+Recon → Enumerate → Exploit → Document → Patch
+I use hands-on labs, real-world target practice, security write-ups, and platforms such as TryHackMe to turn offensive concepts into practical skills.
 
-> **Learn → Practice → Investigate → Document → Improve**
-
-I use hands-on labs, security investigations, projects, and platforms such as **TryHackMe** to turn cybersecurity concepts into practical skills.
-
----
-
-##  Blue Team Focus
+**Red Team & Offensive Focus**
 
 My current focus areas include:
+• 🕵️ Reconnaissance & Attack Surface Mapping
+• 💥 Vulnerability Research & Exploitation
+• 🌐 Web Application Security (OWASP Top 10)
+• 🎯 Bug Bounty Hunting & Responsible Disclosure
+• 🎭 Adversary Simulation & Red Teaming
+• 🔑 Auth, Access Control & Business Logic Flaws
+• 💉 API Security & Injection Testing
+• 🪟 Active Directory & Windows Exploitation
+• 🐧 Linux Privilege Escalation
+• 🌍 Networking & Protocol Analysis
+• 🧠 MITRE ATT&CK (Offensive TTPs)
+• 🎣 Phishing & Social Engineering Simulation
+• 🛠️ Custom Tooling & Scripting
+• 🐍 Python & Bash for Offensive Security
 
-- 🔎 Security Monitoring & Analysis
-- 🚨 Threat Detection
-- 🎯 Threat Hunting
-- 🛡️ SOC Operations
-- 🚑 Incident Response
-- 🧬 Digital Forensics
-- 📊 SIEM & Log Analysis
-- 🪟 Windows 
-- 🐧 Linux 
-- 🌐 Networking
-- 🧠 MITRE ATT&CK
-- 🎣 Phishing Analysis
-- 🔐 Identity & Access Security
-- ⚙️ Security Automation
-- 🐍 Python for Cybersecurity
-
----
-
-## 🧪 Hands-on Security Practice
+**🧪 Hands-on Security Practice**
 
 I'm continuously building practical experience through:
+• TryHackMe Offensive & Web Labs
+• Bug Bounty Programs & VDP Recon
+• Web Exploitation & Bypass Labs
+• Active Directory Attack Chains
+• Privilege Escalation Exercises
+• Source Code & API Security Reviews
+• Custom PoCs & Exploit Development
+• Red Team Engagement Simulations
+• Offensive Security Projects
+• CTFs and Hack Challenges
 
-- TryHackMe Labs
-- SOC Investigation Labs
-- Windows Event Log Analysis
-- Network Traffic Analysis
-- Phishing Investigations
-- Incident Response Scenarios
-- Threat Hunting Exercises
-- Linux & Windows Security Labs
-- Cybersecurity Projects
-- CTFs and Security Challenges
+**🔍 Offensive Testing Methodology**
 
----
-
-## 🔍 Security Investigation Methodology
-
-When investigating a security event, I focus on:
-
-
-Alert
-  ↓
-Triage
-  ↓
-Collect Evidence
-  ↓
-Analyze Indicators
-  ↓
-Determine Scope
-  ↓
-Identify Attack Techniques
-  ↓
-Containment
-  ↓
-Remediation
-  ↓
-Document Findings
-  ↓
-Lessons Learned
+When testing a target or hunting bugs, I focus on:
+Scope & Rules → Recon → Enumeration → Threat Modeling → Exploitation → Impact & PoC → Reporting → Remediation Check → Lessons Learned
